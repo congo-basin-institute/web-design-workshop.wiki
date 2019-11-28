@@ -7,13 +7,15 @@ Introduction to get started writing HTML
 --- 
 ## Examples
 
-**[h1-h4](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements) heading elements**  
-HTML `<h1>–<h6>` elements represent six levels of section headings. `<h1>` is the highest section level and `<h6>` is the lowest. Headings form an outline for your texts. 
+**[`<h1>-<h6>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements)** heading elements  
+HTML `<h1>–<h6>` elements represent six levels of section headings. `<h1>` is the highest section level and `<h6>` is the lowest. Headings form an outline of your text. You should only need to use 3-4 heading levels. 
 
 # `<h1>This is a heading one</h1>`
 ## `<h2>This is a heading two</h2>`
 ### `<h3>This is a heading three</h3>`
 #### `<h4>This is a heading four</h4>`
+#### `<h5>This is a heading five</h5>`
+#### `<h6>This is a heading six</h6>`
 
 1. Avoid using heading tags to resize text. Instead, use the CSS font-size property. Headings use size to indicate their relative importance, but CSS is preferred for general-purpose resizing.
 1. Avoid skipping heading levels: always start from `<h1>`, next use `<h2>` and so on.
@@ -22,16 +24,17 @@ HTML `<h1>–<h6>` elements represent six levels of section headings. `<h1>` is 
 
 --- 
 
+[`<p>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/p) The paragraph element 
 `<p>This is a paragraph tag. Use it to mark a short or long paragraph of text.</p>`
 
 ---
 
-**[strong](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/strong)**  
+**[`<strong>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/strong)**  
 The strong element is an inline element. Wrap the text in a strong tag to convey importance, seriousness, or urgency for its contents. 
 
 In this example the strong element wraps around the `<strong>text of importance</strong>` tag.
 
-**[b](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/b)**  
+**[`<b>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/b)**  
 The bring to attention element is an inline element. Wrap the text in a b tag to draw the reader's attention to the element's contents. 
 
 In this example the b or bold element wraps around the `<b>text to draw your attention</b>` tag.
@@ -40,10 +43,10 @@ In this example the b or bold element wraps around the `<b>text to draw your att
 
 --- 
 
-_[em](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/em)_  
+_[`<em>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/em)_  
 The `<em>` or emphasis tag `<em>wraps around</em>` text to add _emphasis_.
 
-_[i](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/i)_  
+_[`<i>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/i)_  
 The HTML `<i>` element represents a range of text that is set off from the normal text for some reason. Some examples include technical terms, foreign language phrases, or fictional character thoughts. It is typically displayed in italic type.
 
 
