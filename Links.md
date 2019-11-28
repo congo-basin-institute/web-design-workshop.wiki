@@ -12,3 +12,15 @@ To add a link, we need to use a simple element — `<a>` — "a" being the short
 You might get unexpected results if you omit the `https://` or `http://` part, called the protocol, at the beginning of the web address. 
 
 Source: [HTML Basics on Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics)
+
+
+---
+
+## How to Copy and Paste a Link
+
+1. Right-click the link.
+1. Click Copy link.
+1. Right-click the desired location.
+1. Click Paste.
+
+Source: [Wiki How to Copy and Paste a Link](https://www.wikihow.com/Copy-and-Paste-a-Link)
