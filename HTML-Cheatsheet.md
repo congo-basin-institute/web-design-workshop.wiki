@@ -2,8 +2,6 @@
 - paragraphs should use the **p** element
 - importance should be denoted with the **strong** element.
 
-Block elements
-
 # `<h1>This is a header one</h1>`
 ## `<h2>This is a header two</h2>`
 ### `<h3>This is a header three</h3>`
@@ -15,6 +13,12 @@ Block elements
 
 
 **strong**
-The strong element represents strong importance, seriousness, or urgency for its contents.
-This is how you can write the html tag for strong. `<strong>The text goes between and opening and closing tag</strong>`.
+The strong element is an inline element. Wrap the text in a strong tag to convey importance, seriousness, or urgency for its contents. 
+
+In this example the strong element wraps around the `<strong>opening and closing</strong>` tag.
+
+_emphasis_
+`The em element <em>wraps around</em> text to add emphasis`.
+
+
 
