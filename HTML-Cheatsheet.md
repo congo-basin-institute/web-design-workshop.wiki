@@ -13,7 +13,7 @@ Introduction to get started writing HTML
 #### `<h4>This is a header four</h4>`
 ##### `<h5>This is a header five</h5>`
 ###### `<h6>This is a header six</h6>`
-`<p>This is a paragraph tag</p>`
+`<p>This is a paragraph tag. It is use to mark a short or long paragraph of text.</p>`
 
 ---
 
