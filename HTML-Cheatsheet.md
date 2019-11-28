@@ -13,10 +13,17 @@
 
 ---
 
-**strong**  
-The strong tag is an inline element. Wrap the text in a strong tag to convey importance, seriousness, or urgency for its contents. 
+**[strong](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/strong)**  
+The strong element is an inline element. Wrap the text in a strong tag to convey importance, seriousness, or urgency for its contents. 
 
-In this example the strong element wraps around the `<strong>opening and closing</strong>` tag.
+In this example the strong element wraps around the `<strong>text of importance</strong>` tag.
+
+**[b](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/b)**  
+The bring to attention element is an inline element. Wrap the text in a b tag to draw the reader's attention to the element's contents. 
+
+In this example the b or bold element wraps around the `<b>text to draw your attention</b>` tag.
+
+
 
 --- 
 
