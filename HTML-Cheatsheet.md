@@ -50,6 +50,15 @@ _[`<i>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/i)_
 The HTML `<i>` element represents a range of text that is set off from the normal text for some reason. Some examples include technical terms, foreign language phrases, or fictional character thoughts. It is typically displayed in italic type.
 
 
+---
 
+## HTML markup for a book citation
+
+### Code:  
+
+`<p>`Tabi M.K., Tonfack L.B., `<strong>`Ntsomboh-Ntsefong G.`</strong>`, Bilal A.M., Ngando E.G.F., Ngaha D., Njembele C., Kato N.S. & Youmbi E., 2016. Mature zygotic embryo rescue improves in vitro germination and seedling production in high value oil palm (Elaeis guineensis Jacq.) cultivars. `<em>`Industrial Crops and Products`</em>`, 94 : 445-453.`</p>`
+
+### Renders as   
+<p>Tabi M.K., Tonfack L.B., <strong>Ntsomboh-Ntsefong G.</strong>, Bilal A.M., Ngando E.G.F., Ngaha D., Njembele C., Kato N.S. & Youmbi E., 2016. Mature zygotic embryo rescue improves in vitro germination and seedling production in high value oil palm (Elaeis guineensis Jacq.) cultivars. <em>Industrial Crops and Products</em>, 94 : 445-453.</p>
 
 
