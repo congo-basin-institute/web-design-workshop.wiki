@@ -11,13 +11,13 @@
 ###### `<h6>This is a header six</h6>`
 `<p>This is a paragraph tag</p>`
 
-**strong**
+**strong**  
 The strong tag is an inline element. Wrap the text in a strong tag to convey importance, seriousness, or urgency for its contents. 
 
 In this example the strong element wraps around the `<strong>opening and closing</strong>` tag.
 
-_emphasis_
-The em tag `<em>`wraps around`</em>` text to add emphasis.
+_emphasis_  
+The em tag `<em>wraps around</em>` text to add _emphasis_.
 
 
 
