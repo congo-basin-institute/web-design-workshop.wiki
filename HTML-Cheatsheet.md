@@ -1,4 +1,8 @@
-- [HTML Basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics)
+**[HTML Elements Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)**   
+Shows how to write each HTML element and to use CSS to style them. 
+
+**[HTML Basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics)**
+Introduction to get started writing HTML
 
 --- 
 ## Examples
@@ -27,8 +31,11 @@ In this example the b or bold element wraps around the `<b>text to draw your att
 
 --- 
 
-_emphasis_  
-The em tag `<em>wraps around</em>` text to add _emphasis_.
+_[em](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/em)_  
+The `<em>` or emphasis tag `<em>wraps around</em>` text to add _emphasis_.
+
+_[i](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/i)_  
+The HTML `<i>` element represents a range of text that is set off from the normal text for some reason. Some examples include technical terms, foreign language phrases, or fictional character thoughts. It is typically displayed in italic type.
 
 
 
