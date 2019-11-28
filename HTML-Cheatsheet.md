@@ -7,13 +7,22 @@ Introduction to get started writing HTML
 --- 
 ## Examples
 
-# `<h1>This is a header one</h1>`
-## `<h2>This is a header two</h2>`
-### `<h3>This is a header three</h3>`
-#### `<h4>This is a header four</h4>`
-##### `<h5>This is a header five</h5>`
-###### `<h6>This is a header six</h6>`
-`<p>This is a paragraph tag. It is use to mark a short or long paragraph of text.</p>`
+**[h1-h4](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements) heading elements**  
+HTML `<h1>–<h6>` elements represent six levels of section headings. `<h1>` is the highest section level and `<h6>` is the lowest. Headings form an outline for your texts. 
+
+# `<h1>This is a heading one</h1>`
+## `<h2>This is a heading two</h2>`
+### `<h3>This is a heading three</h3>`
+#### `<h4>This is a heading four</h4>`
+
+1. Avoid using heading tags to resize text. Instead, use the CSS font-size property. Headings use size to indicate their relative importance, but CSS is preferred for general-purpose resizing.
+1. Avoid skipping heading levels: always start from `<h1>`, next use `<h2>` and so on.
+1. You should consider avoiding using `<h1>` more than once on a page. 
+
+
+--- 
+
+`<p>This is a paragraph tag. Use it to mark a short or long paragraph of text.</p>`
 
 ---
 
