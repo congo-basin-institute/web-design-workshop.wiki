@@ -25,9 +25,10 @@ Source: [HTML Basics on Mozilla Developer Network](https://developer.mozilla.org
 1. Right-click the desired location.
 1. Click Paste.
 
-### How to Copy a link from a browser address bar. 
+### How to copy a link from your browser address bar. 
 
-Copy and paste an address from the address bar. If you want to share or save a website you're visiting, you can copy the address from the address bar of your browser:
+If you want to share or save a website you're visiting, you can copy the address from the address bar of your browser:
+
 1. Click the address in your browser. 
 1. Select the entire address if it isn't already. Usually the address will automatically be selected when you click it. If it isn't, press Ctrl/⌘ Cmd+A to select the entire thing.
 1. Copy the selected address by right-clicking the selection and clicking "Copy," or by pressing Ctrl/⌘ Cmd+C.
