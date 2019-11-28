@@ -1,5 +1,7 @@
 > Links are very important — they are what makes the web a web! 
 
+## Anchor tag
+
 To add a link, we need to use a simple element — `<a>` — "a" being the short form for "anchor". To make text within your paragraph into a link, follow these steps:
 
 1. Choose some text. We chose the text "Mozilla Manifesto".
