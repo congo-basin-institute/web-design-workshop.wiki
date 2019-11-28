@@ -1,5 +1,8 @@
 - [HTML Basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics)
 
+--- 
+## Examples
+
 # `<h1>This is a header one</h1>`
 ## `<h2>This is a header two</h2>`
 ### `<h3>This is a header three</h3>`
